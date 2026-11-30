@@ -116,12 +116,6 @@ python3 scripts/generate.py
 nix flake check
 ```
 
-## Related
-
-- [jimratliff's notes on `com.apple.symbolichotkeys`](https://gist.github.com/jimratliff/227088cc936065598bedfd91c360334e)
-- [nix-darwin#518](https://github.com/LnL7/nix-darwin/issues/518)
-- [darwin-symbolic-hotkeys](https://github.com/not-in-stock/darwin-symbolic-hotkeys), a similar module for nix-darwin
-
 ## License
 
 [MIT](LICENSE). macOS is a trademark of Apple Inc.; this project is not affiliated with Apple.
