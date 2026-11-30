@@ -1,0 +1,1744 @@
+{
+  "generatedFrom": {
+    "macos": "27.2.1"
+  },
+  "categories": {
+    "accessibility": {
+      "label": "Accessibility"
+    },
+    "appShortcuts": {
+      "label": "App Shortcuts"
+    },
+    "display": {
+      "label": "Display"
+    },
+    "dock": {
+      "label": "Dock"
+    },
+    "inputSources": {
+      "label": "Input Sources"
+    },
+    "keyboard": {
+      "label": "Keyboard"
+    },
+    "missionControl": {
+      "label": "Mission Control"
+    },
+    "presenterOverlay": {
+      "label": "Presenter Overlay"
+    },
+    "screenshots": {
+      "label": "Screenshots"
+    },
+    "spotlight": {
+      "label": "Spotlight"
+    },
+    "windows": {
+      "label": "Windows"
+    }
+  },
+  "hotkeys": [
+    {
+      "id": 7,
+      "category": "keyboard",
+      "name": "moveFocusToTheMenuBar",
+      "label": "Move focus to the menu bar",
+      "default": {
+        "shortcut": "ctrl+f2",
+        "parameters": [
+          65535,
+          120,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 8,
+      "category": "keyboard",
+      "name": "moveFocusToTheDock",
+      "label": "Move focus to the Dock",
+      "default": {
+        "shortcut": "ctrl+f3",
+        "parameters": [
+          65535,
+          99,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 9,
+      "category": "keyboard",
+      "name": "moveFocusToActiveOrNextWindow",
+      "label": "Move focus to active or next window",
+      "default": {
+        "shortcut": "ctrl+f4",
+        "parameters": [
+          65535,
+          118,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 10,
+      "category": "keyboard",
+      "name": "moveFocusToTheWindowToolbar",
+      "label": "Move focus to the window toolbar",
+      "default": {
+        "shortcut": "ctrl+f5",
+        "parameters": [
+          65535,
+          96,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 11,
+      "category": "keyboard",
+      "name": "moveFocusToTheFloatingWindow",
+      "label": "Move focus to the floating window",
+      "default": {
+        "shortcut": "ctrl+f6",
+        "parameters": [
+          65535,
+          97,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 12,
+      "category": "keyboard",
+      "name": "turnKeyboardAccessOnOrOff",
+      "label": "Turn keyboard access on or off",
+      "default": {
+        "shortcut": "ctrl+f1",
+        "parameters": [
+          65535,
+          122,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 13,
+      "category": "keyboard",
+      "name": "changeTheWayTabMovesFocus",
+      "label": "Change the way Tab moves focus",
+      "default": {
+        "shortcut": "ctrl+f7",
+        "parameters": [
+          65535,
+          98,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 15,
+      "category": "accessibility",
+      "name": "turnZoomOnOrOff",
+      "label": "Turn zoom on or off",
+      "default": {
+        "shortcut": "opt+cmd+8",
+        "parameters": [
+          56,
+          28,
+          1572864
+        ],
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 17,
+      "category": "accessibility",
+      "name": "zoomIn",
+      "label": "Zoom in",
+      "default": {
+        "shortcut": "opt+cmd+equal",
+        "parameters": [
+          61,
+          24,
+          1572864
+        ],
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 19,
+      "category": "accessibility",
+      "name": "zoomOut",
+      "label": "Zoom out",
+      "default": {
+        "shortcut": "opt+cmd+minus",
+        "parameters": [
+          45,
+          27,
+          1572864
+        ],
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 21,
+      "category": "accessibility",
+      "name": "invertColors",
+      "label": "Invert colors",
+      "default": {
+        "shortcut": "ctrl+opt+cmd+8",
+        "parameters": [
+          56,
+          28,
+          1835008
+        ],
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 23,
+      "category": "accessibility",
+      "name": "turnImageSmoothingOnOrOff",
+      "label": "Turn image smoothing on or off",
+      "default": {
+        "shortcut": "opt+cmd+backslash",
+        "parameters": [
+          92,
+          42,
+          1572864
+        ],
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 25,
+      "category": "accessibility",
+      "name": "increaseContrast",
+      "label": "Increase contrast",
+      "default": {
+        "shortcut": "ctrl+opt+cmd+period",
+        "parameters": [
+          46,
+          47,
+          1835008
+        ],
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 26,
+      "category": "accessibility",
+      "name": "decreaseContrast",
+      "label": "Decrease contrast",
+      "default": {
+        "shortcut": "ctrl+opt+cmd+comma",
+        "parameters": [
+          44,
+          43,
+          1835008
+        ],
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 27,
+      "category": "keyboard",
+      "name": "moveFocusToNextWindow",
+      "label": "Move focus to next window",
+      "default": {
+        "shortcut": "cmd+grave",
+        "parameters": [
+          96,
+          50,
+          1048576
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 28,
+      "category": "screenshots",
+      "name": "savePictureOfScreenAsAFile",
+      "label": "Save picture of screen as a file",
+      "default": {
+        "shortcut": "shift+cmd+3",
+        "parameters": [
+          51,
+          20,
+          1179648
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 29,
+      "category": "screenshots",
+      "name": "copyPictureOfScreenToTheClipboard",
+      "label": "Copy picture of screen to the clipboard",
+      "default": {
+        "shortcut": "ctrl+shift+cmd+3",
+        "parameters": [
+          51,
+          20,
+          1441792
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 30,
+      "category": "screenshots",
+      "name": "savePictureOfSelectedAreaAsAFile",
+      "label": "Save picture of selected area as a file",
+      "default": {
+        "shortcut": "shift+cmd+4",
+        "parameters": [
+          52,
+          21,
+          1179648
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 31,
+      "category": "screenshots",
+      "name": "copyPictureOfSelectedAreaToTheClipboard",
+      "label": "Copy picture of selected area to the clipboard",
+      "default": {
+        "shortcut": "ctrl+shift+cmd+4",
+        "parameters": [
+          52,
+          21,
+          1441792
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 32,
+      "category": "missionControl",
+      "name": "missionControl",
+      "label": "Mission Control",
+      "default": {
+        "shortcut": "ctrl+up",
+        "parameters": [
+          65535,
+          126,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {
+        "slow": 34
+      },
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 33,
+      "category": "missionControl",
+      "name": "applicationWindows",
+      "label": "Application windows",
+      "default": {
+        "shortcut": "ctrl+down",
+        "parameters": [
+          65535,
+          125,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {
+        "slow": 35
+      },
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 36,
+      "category": "missionControl",
+      "name": "showDesktop",
+      "label": "Show Desktop",
+      "default": {
+        "shortcut": "f11",
+        "parameters": [
+          65535,
+          103,
+          0
+        ],
+        "enabled": true
+      },
+      "variants": {
+        "slow": 37
+      },
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 52,
+      "category": "dock",
+      "name": "turnDockHidingOnOff",
+      "label": "Turn Dock hiding on/off",
+      "default": {
+        "shortcut": "opt+cmd+d",
+        "parameters": [
+          100,
+          2,
+          1572864
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 53,
+      "category": "display",
+      "name": "decreaseDisplayBrightness",
+      "label": "Decrease display brightness",
+      "default": {
+        "shortcut": "f14",
+        "parameters": [
+          65535,
+          107,
+          0
+        ],
+        "enabled": true
+      },
+      "variants": {
+        "prefs": 55
+      },
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 54,
+      "category": "display",
+      "name": "increaseDisplayBrightness",
+      "label": "Increase display brightness",
+      "default": {
+        "shortcut": "f15",
+        "parameters": [
+          65535,
+          113,
+          0
+        ],
+        "enabled": true
+      },
+      "variants": {
+        "prefs": 56
+      },
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 57,
+      "category": "keyboard",
+      "name": "moveFocusToStatusMenus",
+      "label": "Move focus to status menus",
+      "default": {
+        "shortcut": "ctrl+f8",
+        "parameters": [
+          65535,
+          100,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 59,
+      "category": "accessibility",
+      "name": "turnVoiceOverOnOrOff",
+      "label": "Turn VoiceOver on or off",
+      "default": {
+        "shortcut": "cmd+f5",
+        "parameters": [
+          65535,
+          96,
+          1048576
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 60,
+      "category": "inputSources",
+      "name": "selectThePreviousInputSource",
+      "label": "Select the previous input source",
+      "default": {
+        "shortcut": "ctrl+space",
+        "parameters": [
+          32,
+          49,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 61,
+      "category": "inputSources",
+      "name": "selectNextSourceInInputMenu",
+      "label": "Select next source in Input menu",
+      "default": {
+        "shortcut": "ctrl+opt+space",
+        "parameters": [
+          32,
+          49,
+          786432
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 64,
+      "category": "spotlight",
+      "name": "showSpotlightSearch",
+      "label": "Show Spotlight search",
+      "default": {
+        "shortcut": "cmd+space",
+        "parameters": [
+          32,
+          49,
+          1048576
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 65,
+      "category": "spotlight",
+      "name": "showFinderSearchWindow",
+      "label": "Show Finder search window",
+      "default": {
+        "shortcut": "opt+cmd+space",
+        "parameters": [
+          32,
+          49,
+          1572864
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 79,
+      "category": "missionControl",
+      "name": "moveLeftASpace",
+      "label": "Move left a Space",
+      "default": {
+        "shortcut": "ctrl+left",
+        "parameters": [
+          65535,
+          123,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {
+        "slow": 80
+      },
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 81,
+      "category": "missionControl",
+      "name": "moveRightASpace",
+      "label": "Move right a Space",
+      "default": {
+        "shortcut": "ctrl+right",
+        "parameters": [
+          65535,
+          124,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {
+        "slow": 82
+      },
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 98,
+      "category": "appShortcuts",
+      "name": "showHelpMenu",
+      "label": "Show Help menu",
+      "default": {
+        "shortcut": "shift+cmd+slash",
+        "parameters": [
+          47,
+          44,
+          1179648
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 118,
+      "category": "missionControl",
+      "name": "switchToDesktop1",
+      "label": "Switch to Desktop 1",
+      "default": {
+        "shortcut": "ctrl+1",
+        "parameters": [
+          49,
+          18,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 119,
+      "category": "missionControl",
+      "name": "switchToDesktop2",
+      "label": "Switch to Desktop 2",
+      "default": {
+        "shortcut": "ctrl+2",
+        "parameters": [
+          50,
+          19,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 120,
+      "category": "missionControl",
+      "name": "switchToDesktop3",
+      "label": "Switch to Desktop 3",
+      "default": {
+        "shortcut": "ctrl+3",
+        "parameters": [
+          51,
+          20,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 121,
+      "category": "missionControl",
+      "name": "switchToDesktop4",
+      "label": "Switch to Desktop 4",
+      "default": {
+        "shortcut": "ctrl+4",
+        "parameters": [
+          52,
+          21,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 122,
+      "category": "missionControl",
+      "name": "switchToDesktop5",
+      "label": "Switch to Desktop 5",
+      "default": {
+        "shortcut": "ctrl+5",
+        "parameters": [
+          53,
+          23,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 123,
+      "category": "missionControl",
+      "name": "switchToDesktop6",
+      "label": "Switch to Desktop 6",
+      "default": {
+        "shortcut": "ctrl+6",
+        "parameters": [
+          54,
+          22,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 124,
+      "category": "missionControl",
+      "name": "switchToDesktop7",
+      "label": "Switch to Desktop 7",
+      "default": {
+        "shortcut": "ctrl+7",
+        "parameters": [
+          55,
+          26,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 125,
+      "category": "missionControl",
+      "name": "switchToDesktop8",
+      "label": "Switch to Desktop 8",
+      "default": {
+        "shortcut": "ctrl+8",
+        "parameters": [
+          56,
+          28,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 126,
+      "category": "missionControl",
+      "name": "switchToDesktop9",
+      "label": "Switch to Desktop 9",
+      "default": {
+        "shortcut": "ctrl+9",
+        "parameters": [
+          57,
+          25,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 127,
+      "category": "missionControl",
+      "name": "switchToDesktop10",
+      "label": "Switch to Desktop 10",
+      "default": {
+        "shortcut": "ctrl+0",
+        "parameters": [
+          48,
+          29,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 128,
+      "category": "missionControl",
+      "name": "switchToDesktop11",
+      "label": "Switch to Desktop 11",
+      "default": {
+        "shortcut": "ctrl+opt+1",
+        "parameters": [
+          49,
+          18,
+          786432
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 129,
+      "category": "missionControl",
+      "name": "switchToDesktop12",
+      "label": "Switch to Desktop 12",
+      "default": {
+        "shortcut": "ctrl+opt+2",
+        "parameters": [
+          50,
+          19,
+          786432
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 130,
+      "category": "missionControl",
+      "name": "switchToDesktop13",
+      "label": "Switch to Desktop 13",
+      "default": {
+        "shortcut": "ctrl+opt+3",
+        "parameters": [
+          51,
+          20,
+          786432
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 131,
+      "category": "missionControl",
+      "name": "switchToDesktop14",
+      "label": "Switch to Desktop 14",
+      "default": {
+        "shortcut": "ctrl+opt+4",
+        "parameters": [
+          52,
+          21,
+          786432
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 132,
+      "category": "missionControl",
+      "name": "switchToDesktop15",
+      "label": "Switch to Desktop 15",
+      "default": {
+        "shortcut": "ctrl+opt+5",
+        "parameters": [
+          53,
+          23,
+          786432
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 133,
+      "category": "missionControl",
+      "name": "switchToDesktop16",
+      "label": "Switch to Desktop 16",
+      "default": {
+        "shortcut": "ctrl+opt+6",
+        "parameters": [
+          54,
+          22,
+          786432
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 156,
+      "category": "keyboard",
+      "name": "showHideTrackpadHandwriting",
+      "label": "Show/Hide Trackpad Handwriting",
+      "default": {
+        "shortcut": "ctrl+shift+space",
+        "parameters": [
+          32,
+          49,
+          393216
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 159,
+      "category": "keyboard",
+      "name": "showContextualMenu",
+      "label": "Show contextual menu",
+      "default": {
+        "shortcut": "ctrl+return",
+        "parameters": [
+          65535,
+          36,
+          262144
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 160,
+      "category": "spotlight",
+      "name": "showApps",
+      "label": "Show Apps",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 162,
+      "category": "accessibility",
+      "name": "showAccessibilityControls",
+      "label": "Show Accessibility controls",
+      "default": {
+        "shortcut": "opt+cmd+f5",
+        "parameters": [
+          65535,
+          96,
+          1572864
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 163,
+      "category": "missionControl",
+      "name": "showNotificationCenter",
+      "label": "Show Notification Center",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 175,
+      "category": "missionControl",
+      "name": "turnDoNotDisturbOnOff",
+      "label": "Turn Do Not Disturb on/off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 179,
+      "category": "accessibility",
+      "name": "turnFocusFollowingOnOrOff",
+      "label": "Turn focus following on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 181,
+      "category": "screenshots",
+      "name": "savePictureOfTheTouchBarAsAFile",
+      "label": "Save picture of the Touch Bar as a file",
+      "default": {
+        "shortcut": "shift+cmd+7",
+        "parameters": [
+          55,
+          26,
+          1179648
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 182,
+      "category": "screenshots",
+      "name": "copyPictureOfTheTouchBarToTheClipboard",
+      "label": "Copy picture of the Touch Bar to the clipboard",
+      "default": {
+        "shortcut": "ctrl+shift+cmd+7",
+        "parameters": [
+          55,
+          26,
+          1441792
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 184,
+      "category": "screenshots",
+      "name": "screenshotAndRecordingOptions",
+      "label": "Screenshot and recording options",
+      "default": {
+        "shortcut": "shift+cmd+5",
+        "parameters": [
+          53,
+          23,
+          1179648
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 190,
+      "category": "missionControl",
+      "name": "quickNote",
+      "label": "Quick Note",
+      "default": {
+        "shortcut": "fn+q",
+        "parameters": [
+          113,
+          12,
+          8388608
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 215,
+      "category": "accessibility",
+      "name": "turnLiveCaptionsOnOrOff",
+      "label": "Turn Live Captions on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 216,
+      "category": "accessibility",
+      "name": "pauseOrResumeTranscription",
+      "label": "Pause or resume transcription",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 217,
+      "category": "accessibility",
+      "name": "turnTypeToSpeakOnOrOff",
+      "label": "Turn type to speak on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 218,
+      "category": "accessibility",
+      "name": "switchBetweenTranscribingComputerAudioAndMicrophone",
+      "label": "Switch between transcribing computer audio and microphone",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 219,
+      "category": "accessibility",
+      "name": "turnKeepOnscreenOnOrOff",
+      "label": "Turn keep onscreen on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 222,
+      "category": "missionControl",
+      "name": "turnStageManagerOnOff",
+      "label": "Turn Stage Manager on/off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 223,
+      "category": "presenterOverlay",
+      "name": "turnPresenterOverlayLargeOnOrOff",
+      "label": "Turn Presenter Overlay (large) on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 224,
+      "category": "presenterOverlay",
+      "name": "turnPresenterOverlaySmallOnOrOff",
+      "label": "Turn Presenter Overlay (small) on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 225,
+      "category": "accessibility",
+      "name": "turnLiveSpeechOnOrOff",
+      "label": "Turn Live Speech on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 226,
+      "category": "accessibility",
+      "name": "toggleVisibility",
+      "label": "Toggle visibility",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 227,
+      "category": "accessibility",
+      "name": "pauseOrResumeSpeech",
+      "label": "Pause or resume speech",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 228,
+      "category": "accessibility",
+      "name": "cancelSpeech",
+      "label": "Cancel speech",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 229,
+      "category": "accessibility",
+      "name": "hideOrShowPhrases",
+      "label": "Hide or show phrases",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 230,
+      "category": "accessibility",
+      "name": "turnSpeakSelectionOnOrOff",
+      "label": "Turn speak selection on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 231,
+      "category": "accessibility",
+      "name": "turnSpeakItemUnderThePointerOnOrOff",
+      "label": "Turn speak item under the pointer on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 232,
+      "category": "accessibility",
+      "name": "turnTypingFeedbackOnOrOff",
+      "label": "Turn typing feedback on or off",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 233,
+      "category": "windows",
+      "name": "minimize",
+      "label": "Minimize",
+      "default": {
+        "shortcut": "cmd+m",
+        "parameters": [
+          109,
+          46,
+          1048576
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 235,
+      "category": "windows",
+      "name": "zoom",
+      "label": "Zoom",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 237,
+      "category": "windows",
+      "name": "fill",
+      "label": "Fill",
+      "default": {
+        "shortcut": "fn+ctrl+f",
+        "parameters": [
+          102,
+          3,
+          8650752
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 238,
+      "category": "windows",
+      "name": "center",
+      "label": "Center",
+      "default": {
+        "shortcut": "fn+ctrl+c",
+        "parameters": [
+          99,
+          8,
+          8650752
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 239,
+      "category": "windows",
+      "name": "returnToPreviousSize",
+      "label": "Return to Previous Size",
+      "default": {
+        "shortcut": "fn+ctrl+r",
+        "parameters": [
+          114,
+          15,
+          8650752
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 240,
+      "category": "windows",
+      "name": "tileLeftHalf",
+      "label": "Tile Left Half",
+      "default": {
+        "shortcut": "fn+ctrl+left",
+        "parameters": [
+          65535,
+          123,
+          8650752
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 241,
+      "category": "windows",
+      "name": "tileRightHalf",
+      "label": "Tile Right Half",
+      "default": {
+        "shortcut": "fn+ctrl+right",
+        "parameters": [
+          65535,
+          124,
+          8650752
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 242,
+      "category": "windows",
+      "name": "tileTopHalf",
+      "label": "Tile Top Half",
+      "default": {
+        "shortcut": "fn+ctrl+up",
+        "parameters": [
+          65535,
+          126,
+          8650752
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 243,
+      "category": "windows",
+      "name": "tileBottomHalf",
+      "label": "Tile Bottom Half",
+      "default": {
+        "shortcut": "fn+ctrl+down",
+        "parameters": [
+          65535,
+          125,
+          8650752
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 244,
+      "category": "windows",
+      "name": "tileTopLeftQuarter",
+      "label": "Tile Top Left Quarter",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 245,
+      "category": "windows",
+      "name": "tileTopRightQuarter",
+      "label": "Tile Top Right Quarter",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 246,
+      "category": "windows",
+      "name": "tileBottomLeftQuarter",
+      "label": "Tile Bottom Left Quarter",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 247,
+      "category": "windows",
+      "name": "tileBottomRightQuarter",
+      "label": "Tile Bottom Right Quarter",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 248,
+      "category": "windows",
+      "name": "arrangeLeftAndRight",
+      "label": "Arrange Left and Right",
+      "default": {
+        "shortcut": "fn+ctrl+shift+left",
+        "parameters": [
+          65535,
+          123,
+          8781824
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 249,
+      "category": "windows",
+      "name": "arrangeRightAndLeft",
+      "label": "Arrange Right and Left",
+      "default": {
+        "shortcut": "fn+ctrl+shift+right",
+        "parameters": [
+          65535,
+          124,
+          8781824
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 250,
+      "category": "windows",
+      "name": "arrangeTopAndBottom",
+      "label": "Arrange Top and Bottom",
+      "default": {
+        "shortcut": "fn+ctrl+shift+up",
+        "parameters": [
+          65535,
+          126,
+          8781824
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 251,
+      "category": "windows",
+      "name": "arrangeBottomAndTop",
+      "label": "Arrange Bottom and Top",
+      "default": {
+        "shortcut": "fn+ctrl+shift+down",
+        "parameters": [
+          65535,
+          125,
+          8781824
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 256,
+      "category": "windows",
+      "name": "arrangeInQuarters",
+      "label": "Arrange in Quarters",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 257,
+      "category": "windows",
+      "name": "fullScreenTileLeft",
+      "label": "Full Screen Tile Left",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 258,
+      "category": "windows",
+      "name": "fullScreenTileRight",
+      "label": "Full Screen Tile Right",
+      "default": {
+        "shortcut": null,
+        "parameters": null,
+        "enabled": false
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 260,
+      "category": "missionControl",
+      "name": "gameOverlay",
+      "label": "Game Overlay",
+      "default": {
+        "shortcut": "cmd+escape",
+        "parameters": [
+          65535,
+          53,
+          1048576
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 261,
+      "category": "screenshots",
+      "name": "askSiriAboutSelectedArea",
+      "label": "Ask Siri about selected area",
+      "default": {
+        "shortcut": "shift+cmd+6",
+        "parameters": [
+          54,
+          22,
+          1179648
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    },
+    {
+      "id": 263,
+      "category": "screenshots",
+      "name": "askSiriAboutActiveWindow",
+      "label": "Ask Siri about active window",
+      "default": {
+        "shortcut": "shift+cmd+space",
+        "parameters": [
+          32,
+          49,
+          1179648
+        ],
+        "enabled": true
+      },
+      "variants": {},
+      "firstSeen": "27.2.1",
+      "lastSeen": "27.2.1"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-latest, macos-15]
+    runs-on: ${{ matrix.runner }}
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: cachix/install-nix-action@v32
+      - run: nix flake check
+      - name: Check formatting
+        run: nix fmt -- --check .
+
+  scripts:
+    runs-on: macos-15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - name: Generate data from this runner's macOS
+        run: python3 scripts/generate.py --out "$RUNNER_TEMP/hotkeys.json"
+      - name: Dump the runner's hotkeys
+        run: python3 scripts/dump.py

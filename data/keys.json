@@ -1,0 +1,465 @@
+{
+  "modifiers": {
+    "fn": 8388608,
+    "ctrl": 262144,
+    "opt": 524288,
+    "shift": 131072,
+    "cmd": 1048576
+  },
+  "modifierOrder": [
+    "fn",
+    "ctrl",
+    "opt",
+    "shift",
+    "cmd"
+  ],
+  "modifierAliases": {
+    "globe": "fn",
+    "control": "ctrl",
+    "option": "opt",
+    "alt": "opt",
+    "command": "cmd"
+  },
+  "keys": {
+    "a": {
+      "code": 0,
+      "char": 97
+    },
+    "s": {
+      "code": 1,
+      "char": 115
+    },
+    "d": {
+      "code": 2,
+      "char": 100
+    },
+    "f": {
+      "code": 3,
+      "char": 102
+    },
+    "h": {
+      "code": 4,
+      "char": 104
+    },
+    "g": {
+      "code": 5,
+      "char": 103
+    },
+    "z": {
+      "code": 6,
+      "char": 122
+    },
+    "x": {
+      "code": 7,
+      "char": 120
+    },
+    "c": {
+      "code": 8,
+      "char": 99
+    },
+    "v": {
+      "code": 9,
+      "char": 118
+    },
+    "b": {
+      "code": 11,
+      "char": 98
+    },
+    "q": {
+      "code": 12,
+      "char": 113
+    },
+    "w": {
+      "code": 13,
+      "char": 119
+    },
+    "e": {
+      "code": 14,
+      "char": 101
+    },
+    "r": {
+      "code": 15,
+      "char": 114
+    },
+    "y": {
+      "code": 16,
+      "char": 121
+    },
+    "t": {
+      "code": 17,
+      "char": 116
+    },
+    "1": {
+      "code": 18,
+      "char": 49
+    },
+    "2": {
+      "code": 19,
+      "char": 50
+    },
+    "3": {
+      "code": 20,
+      "char": 51
+    },
+    "4": {
+      "code": 21,
+      "char": 52
+    },
+    "6": {
+      "code": 22,
+      "char": 54
+    },
+    "5": {
+      "code": 23,
+      "char": 53
+    },
+    "equal": {
+      "code": 24,
+      "char": 61
+    },
+    "9": {
+      "code": 25,
+      "char": 57
+    },
+    "7": {
+      "code": 26,
+      "char": 55
+    },
+    "minus": {
+      "code": 27,
+      "char": 45
+    },
+    "8": {
+      "code": 28,
+      "char": 56
+    },
+    "0": {
+      "code": 29,
+      "char": 48
+    },
+    "rightbracket": {
+      "code": 30,
+      "char": 93
+    },
+    "o": {
+      "code": 31,
+      "char": 111
+    },
+    "u": {
+      "code": 32,
+      "char": 117
+    },
+    "leftbracket": {
+      "code": 33,
+      "char": 91
+    },
+    "i": {
+      "code": 34,
+      "char": 105
+    },
+    "p": {
+      "code": 35,
+      "char": 112
+    },
+    "return": {
+      "code": 36,
+      "char": 65535
+    },
+    "l": {
+      "code": 37,
+      "char": 108
+    },
+    "j": {
+      "code": 38,
+      "char": 106
+    },
+    "quote": {
+      "code": 39,
+      "char": 39
+    },
+    "k": {
+      "code": 40,
+      "char": 107
+    },
+    "semicolon": {
+      "code": 41,
+      "char": 59
+    },
+    "backslash": {
+      "code": 42,
+      "char": 92
+    },
+    "comma": {
+      "code": 43,
+      "char": 44
+    },
+    "slash": {
+      "code": 44,
+      "char": 47
+    },
+    "n": {
+      "code": 45,
+      "char": 110
+    },
+    "m": {
+      "code": 46,
+      "char": 109
+    },
+    "period": {
+      "code": 47,
+      "char": 46
+    },
+    "tab": {
+      "code": 48,
+      "char": 65535
+    },
+    "space": {
+      "code": 49,
+      "char": 32
+    },
+    "grave": {
+      "code": 50,
+      "char": 96
+    },
+    "delete": {
+      "code": 51,
+      "char": 65535
+    },
+    "escape": {
+      "code": 53,
+      "char": 65535
+    },
+    "f17": {
+      "code": 64,
+      "char": 65535
+    },
+    "keypaddecimal": {
+      "code": 65,
+      "char": 65535
+    },
+    "keypadmultiply": {
+      "code": 67,
+      "char": 65535
+    },
+    "keypadplus": {
+      "code": 69,
+      "char": 65535
+    },
+    "keypadclear": {
+      "code": 71,
+      "char": 65535
+    },
+    "keypaddivide": {
+      "code": 75,
+      "char": 65535
+    },
+    "keypadenter": {
+      "code": 76,
+      "char": 65535
+    },
+    "keypadminus": {
+      "code": 78,
+      "char": 65535
+    },
+    "f18": {
+      "code": 79,
+      "char": 65535
+    },
+    "f19": {
+      "code": 80,
+      "char": 65535
+    },
+    "keypadequals": {
+      "code": 81,
+      "char": 65535
+    },
+    "keypad0": {
+      "code": 82,
+      "char": 65535
+    },
+    "keypad1": {
+      "code": 83,
+      "char": 65535
+    },
+    "keypad2": {
+      "code": 84,
+      "char": 65535
+    },
+    "keypad3": {
+      "code": 85,
+      "char": 65535
+    },
+    "keypad4": {
+      "code": 86,
+      "char": 65535
+    },
+    "keypad5": {
+      "code": 87,
+      "char": 65535
+    },
+    "keypad6": {
+      "code": 88,
+      "char": 65535
+    },
+    "keypad7": {
+      "code": 89,
+      "char": 65535
+    },
+    "f20": {
+      "code": 90,
+      "char": 65535
+    },
+    "keypad8": {
+      "code": 91,
+      "char": 65535
+    },
+    "keypad9": {
+      "code": 92,
+      "char": 65535
+    },
+    "jisyen": {
+      "code": 93,
+      "char": 65535
+    },
+    "jisunderscore": {
+      "code": 94,
+      "char": 65535
+    },
+    "jiskeypadcomma": {
+      "code": 95,
+      "char": 65535
+    },
+    "f5": {
+      "code": 96,
+      "char": 65535
+    },
+    "f6": {
+      "code": 97,
+      "char": 65535
+    },
+    "f7": {
+      "code": 98,
+      "char": 65535
+    },
+    "f3": {
+      "code": 99,
+      "char": 65535
+    },
+    "f8": {
+      "code": 100,
+      "char": 65535
+    },
+    "f9": {
+      "code": 101,
+      "char": 65535
+    },
+    "jiseisu": {
+      "code": 102,
+      "char": 65535
+    },
+    "f11": {
+      "code": 103,
+      "char": 65535
+    },
+    "jiskana": {
+      "code": 104,
+      "char": 65535
+    },
+    "f13": {
+      "code": 105,
+      "char": 65535
+    },
+    "f16": {
+      "code": 106,
+      "char": 65535
+    },
+    "f14": {
+      "code": 107,
+      "char": 65535
+    },
+    "f10": {
+      "code": 109,
+      "char": 65535
+    },
+    "f12": {
+      "code": 111,
+      "char": 65535
+    },
+    "f15": {
+      "code": 113,
+      "char": 65535
+    },
+    "help": {
+      "code": 114,
+      "char": 65535
+    },
+    "home": {
+      "code": 115,
+      "char": 65535
+    },
+    "pageup": {
+      "code": 116,
+      "char": 65535
+    },
+    "forwarddelete": {
+      "code": 117,
+      "char": 65535
+    },
+    "f4": {
+      "code": 118,
+      "char": 65535
+    },
+    "end": {
+      "code": 119,
+      "char": 65535
+    },
+    "f2": {
+      "code": 120,
+      "char": 65535
+    },
+    "pagedown": {
+      "code": 121,
+      "char": 65535
+    },
+    "f1": {
+      "code": 122,
+      "char": 65535
+    },
+    "left": {
+      "code": 123,
+      "char": 65535
+    },
+    "right": {
+      "code": 124,
+      "char": 65535
+    },
+    "down": {
+      "code": 125,
+      "char": 65535
+    },
+    "up": {
+      "code": 126,
+      "char": 65535
+    }
+  },
+  "keyAliases": {
+    "'": "quote",
+    ",": "comma",
+    "-": "minus",
+    ".": "period",
+    "/": "slash",
+    ";": "semicolon",
+    "=": "equal",
+    "[": "leftbracket",
+    "\\": "backslash",
+    "]": "rightbracket",
+    "`": "grave",
+    "arrowdown": "down",
+    "arrowleft": "left",
+    "arrowright": "right",
+    "arrowup": "up",
+    "backspace": "delete",
+    "enter": "return",
+    "esc": "escape"
+  }
+}
