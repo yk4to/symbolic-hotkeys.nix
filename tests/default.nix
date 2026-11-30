@@ -5,35 +5,11 @@
 
   throws = expr: !(builtins.tryEval (builtins.deepSeq expr expr)).success;
 
-  # Stubs only the nix-darwin options the module writes to.
   evalDarwinAll = settingsList:
-    (lib.evalModules {
-      modules =
-        [
-          ../modules/darwin.nix
-          {
-            options.warnings = lib.mkOption {
-              type = lib.types.listOf lib.types.str;
-              default = [];
-            };
-            options.system = {
-              primaryUser = lib.mkOption {
-                type = lib.types.str;
-                default = "alice";
-              };
-              defaults.CustomUserPreferences = lib.mkOption {
-                type = lib.types.attrsOf lib.types.anything;
-                default = {};
-              };
-              activationScripts.postActivation.text = lib.mkOption {
-                type = lib.types.lines;
-                default = "";
-              };
-            };
-          }
-        ]
-        ++ map (s: {symbolicHotKeys = s;}) settingsList;
-    }).config;
+    import ./eval-darwin.nix {
+      inherit lib;
+      modules = map (s: {symbolicHotKeys = s;}) settingsList;
+    };
 
   evalDarwin = settings: evalDarwinAll [settings];
 

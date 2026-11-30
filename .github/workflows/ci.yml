@@ -27,7 +27,10 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
+      - uses: cachix/install-nix-action@v32
       - name: Generate data from this runner's macOS
         run: python3 scripts/generate.py --out "$RUNNER_TEMP/hotkeys.json"
-      - name: Dump the runner's hotkeys
-        run: python3 scripts/dump.py
+      - name: Dump the fixture and evaluate the result
+        run: tests/check-dump.sh tests/fixtures/symbolichotkeys.plist
+      - name: Dump the runner's hotkeys and evaluate the result
+        run: tests/check-dump.sh
