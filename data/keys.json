@@ -61,6 +61,10 @@
       "code": 9,
       "char": 118
     },
+    "section": {
+      "code": 10,
+      "char": 167
+    },
     "b": {
       "code": 11,
       "char": 98
@@ -460,6 +464,7 @@
     "arrowup": "up",
     "backspace": "delete",
     "enter": "return",
-    "esc": "escape"
+    "esc": "escape",
+    "§": "section"
   }
 }

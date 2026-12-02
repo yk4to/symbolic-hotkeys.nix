@@ -56,6 +56,14 @@
       expr = parse "shift+cmd+/";
       expected = [47 44 1179648];
     };
+    testIsoSection = {
+      expr = [(parse "cmd+section") (parse "cmd+§")];
+      expected = [[167 10 1048576] [167 10 1048576]];
+    };
+    testJisKeys = {
+      expr = parse "ctrl+jiskana";
+      expected = [65535 104 262144];
+    };
     testUnknownKey = {
       expr = throws (parse "ctrl+nope");
       expected = true;
